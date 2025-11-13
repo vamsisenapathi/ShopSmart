@@ -1,0 +1,16 @@
+// store/actionTypes.js
+
+const actionTypes = Object.freeze({
+  ADD_TO_CART: 'ADD_TO_CART',
+  REMOVE_FROM_CART: 'REMOVE_FROM_CART',
+  UPDATE_QUANTITY: 'UPDATE_QUANTITY',
+  CLEAR_CART: 'CLEAR_CART',
+  SET_PRODUCTS: 'SET_PRODUCTS',
+  SET_USER: 'SET_USER',
+  SET_LOADING: 'SET_LOADING',
+  SET_ERROR: 'SET_ERROR',
+  SET_SUCCESS: 'SET_SUCCESS',
+  SET_ORDERS: 'SET_ORDERS'
+});
+
+export default actionTypes;
